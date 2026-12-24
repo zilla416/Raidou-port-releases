@@ -1,0 +1,16 @@
+# Never in this repo: anything from the disc, saves, and builds (those go on the Releases page)
+*.iso
+*.bin
+*.cue
+*.pcm
+*.at3
+*.mp4
+*.elf
+*.self
+*.vpk
+at3/
+movies/
+cards/
+*_vita_data/
+__pycache__/
+*.pyc
